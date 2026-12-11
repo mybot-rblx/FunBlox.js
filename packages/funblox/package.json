@@ -42,6 +42,6 @@
   "dependencies": {
     "got-cjs": "12.5.4",
     "tough-cookie": "^5.0.0",
-    "tough-cookie-file-store": "^2.0.3"
+    "tough-cookie-file-store": "^4.0.0"
   }
 }
